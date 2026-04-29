@@ -1,0 +1,10 @@
+mcs.metadata:
+  componentName: Comercial
+  description: Este origen de conocimiento proporciona información que se encuentra en Comercial SharePoint.
+kind: KnowledgeSourceConfiguration
+source:
+  kind: FederatedStructuredSearchSource
+  connectionProperties:
+    mode: Invoker
+
+  skillConfiguration: Comercial_7LcoTjz3UU56BxWTTmbQY

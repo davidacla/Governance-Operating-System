@@ -1,0 +1,10 @@
+mcs.metadata:
+  componentName: GEO
+  description: Este origen de conocimiento proporciona información que se encuentra en GEO SharePoint.
+kind: KnowledgeSourceConfiguration
+source:
+  kind: FederatedStructuredSearchSource
+  connectionProperties:
+    mode: Invoker
+
+  skillConfiguration: GEO_5tF_3JD8Blme9dBjth72E

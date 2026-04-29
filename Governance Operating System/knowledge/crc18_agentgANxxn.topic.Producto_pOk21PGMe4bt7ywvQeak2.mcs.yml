@@ -1,0 +1,10 @@
+mcs.metadata:
+  componentName: Producto
+  description: Este origen de conocimiento proporciona información que se encuentra en Producto SharePoint.
+kind: KnowledgeSourceConfiguration
+source:
+  kind: FederatedStructuredSearchSource
+  connectionProperties:
+    mode: Invoker
+
+  skillConfiguration: Producto_5vLenLl095ZpbKBLsxKeG

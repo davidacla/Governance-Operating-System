@@ -1,0 +1,10 @@
+mcs.metadata:
+  componentName: Experiencia
+  description: Este origen de conocimiento proporciona información que se encuentra en Experiencia SharePoint.
+kind: KnowledgeSourceConfiguration
+source:
+  kind: FederatedStructuredSearchSource
+  connectionProperties:
+    mode: Invoker
+
+  skillConfiguration: Experiencia_nlXAhDF4C32nrDz_Mt8bu

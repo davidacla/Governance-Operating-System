@@ -1,0 +1,10 @@
+mcs.metadata:
+  componentName: TH
+  description: Este origen de conocimiento proporciona información que se encuentra en TH SharePoint.
+kind: KnowledgeSourceConfiguration
+source:
+  kind: FederatedStructuredSearchSource
+  connectionProperties:
+    mode: Invoker
+
+  skillConfiguration: TH_3MWaqTHDCAp7MKrPA0s7x

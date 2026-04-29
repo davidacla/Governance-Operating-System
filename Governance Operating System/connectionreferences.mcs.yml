@@ -1,0 +1,7 @@
+﻿connectionReferences:
+  - connectionReferenceLogicalName: crc18_agentgANxxn.shared_a365copilotchatmcp.shared-a365copilotch-1d0ba019-64bf-4ad2-b666-5373d27adaaf
+    connectorId: /providers/Microsoft.PowerApps/apis/shared_a365copilotchatmcp
+  - connectionReferenceLogicalName: crc18_agentgANxxn.shared_a365memcp.shared-a365memcp-020e1b1f-a26d-4696-b769-14d1e2668625
+    connectorId: /providers/Microsoft.PowerApps/apis/shared_a365memcp
+  - connectionReferenceLogicalName: crc18_agentgANxxn.shared_powerbi.shared-powerbi-governance
+    connectorId: /providers/Microsoft.PowerApps/apis/shared_powerbi

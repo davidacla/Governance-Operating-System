@@ -1,0 +1,10 @@
+mcs.metadata:
+  componentName: DNA
+  description: Este origen de conocimiento proporciona información que se encuentra en DNA SharePoint.
+kind: KnowledgeSourceConfiguration
+source:
+  kind: FederatedStructuredSearchSource
+  connectionProperties:
+    mode: Invoker
+
+  skillConfiguration: DNA_EwvugbXPKBICIwIEhkwaX
